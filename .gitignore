@@ -1,0 +1,104 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The Dart binaries and Pub cache
+.dart_server/
+.pub-cache/
+.pub/
+build/
+bin/
+
+# Flutter related
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-resolved
+.version
+android/
+build/
+flutter_*.png
+ios/Flutter/.last_build_ids
+ios/Flutter/ephemeral/
+ios/Pods/
+lib/generated/
+linux/
+macos/
+test/
+web/
+windows/
+
+# IDE related
+.atom/
+.codekit
+.vscode/
+*.code-workspace
+*.sublime-workspace
+
+# Firebase / Google Cloud related
+.firebase/
+firebase-debug.log
+firestore.indexes
+firestore.rules
+database.rules.json
+storage.rules
+functions/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / npm related
+node_modules/
+npm-debug.log
+package-lock.json
+yarn-error.log
+yarn.lock
+
+# Ruby / Bundler related
+.bundle/
+vendor/bundle
+
+# Temporal files
+*.temp
+*.bak
+*.swp
+*~
+
+# Android Studio / Gradle related
+.c.gradle/
+gradle/app/libs/
+gradle/dependency-cache/
+gradle/wrapper/
+
+# Local configuration (sdk path, etc)
+flutter/local.properties
+
+# Proguard
+proguard-android-optimize.txt
+proguard-project.txt
+
+# Code generation
+*.g.dart
+*.freezed.dart
+
+# Coverage
+coverage/
+
+# Test
+.test_result/
